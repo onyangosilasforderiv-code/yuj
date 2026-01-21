@@ -1,0 +1,6 @@
+# Dependencies for Advanced ML Trading Bot
+websockets
+numpy
+scikit-learn
+torch
+transformers
